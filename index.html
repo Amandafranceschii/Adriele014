@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para Adriele</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #e0f7fa);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3em;
+      color: #d63384;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.3em;
+      color: #333;
+      max-width: 600px;
+      margin-bottom: 15px;
+    }
+    .hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0; left: 0;
+      overflow: hidden;
+      z-index: -1;
+    }
+    .hearts span {
+      position: absolute;
+      display: block;
+      color: #ff6b81;
+      animation: float 10s linear infinite;
+      font-size: 2rem;
+    }
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts">
+    <span style="left:10%;">❤️</span>
+    <span style="left:20%; animation-delay: 2s;">💗</span>
+    <span style="left:30%; animation-delay: 4s;">💖</span>
+    <span style="left:40%; animation-delay: 1s;">💘</span>
+    <span style="left:50%; animation-delay: 3s;">💕</span>
+    <span style="left:60%; animation-delay: 5s;">💝</span>
+  </div>
+  <h1>Para Adriele 💖</h1>
+  <p>São exatamente 00:00. Enquanto você dorme em paz, eu tô aqui pensando na gente… escrevendo sobre o quanto eu te amo.</p>
+  <p>Quero que saiba que desejo estar na sua vida até a eternidade — e mesmo assim, acho que nem isso seria tempo suficiente pra expressar tudo que sinto por você.</p>
+  <p>Sou completamente apaixonada pela sua alma, pelo seu caráter, pelo seu jeito único de ser. Amo te tocar com a ponta dos dedos, sentir sua pele, cada detalhe seu… como se meu corpo inteiro soubesse que é em você que mora o meu lar.</p>
+  <p>Você é o meu pra sempre. Minha melhor escolha. Meu lugar seguro. 🌙💫</p>
+  <audio autoplay loop>
+    <source src="mirrors.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio :(
+  </audio>
+</body>
+</html>
